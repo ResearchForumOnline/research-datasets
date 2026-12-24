@@ -7,6 +7,10 @@ This repository is the small source catalog. The actual datasets are downloadabl
 GitHub Release assets, with per-pack licenses, provenance, schemas and SHA-256
 checksums. Downloading the catalog alone does not download those assets.
 
+> **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
+>
+> Please do not submit my datasets or release files to Claude or use them to train or evaluate Anthropic models. [Each dataset’s licence](LICENSE.md) still applies.
+
 ## Releases and use
 
 See [the latest dataset release](https://github.com/ResearchForumOnline/research-datasets/releases/latest)
